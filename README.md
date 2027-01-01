@@ -1,40 +1,65 @@
 
+<!-- ====================================================== -->
+<!--                  BINAM NEPAL README                    -->
+<!-- ====================================================== -->
+
 <div align="center">
 
-# 👋 Hi, I'm Binam Nepal
+<img width="100%" src="./assets/main.gif" alt="Binam Nepal Developer Banner"/>
 
-### Full-Stack Developer | Python Developer | AI Enthusiast
+<br/>
 
-*Turning ideas into working software.*
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Binam+Nepal+%F0%9F%91%8B;Full-Stack+Developer;Python+%26+AI+Enthusiast;Turning+Ideas+Into+Working+Software" alt="Typing SVG"/>
+</a>
 
-📍 Kathmandu, Nepal
+<br/><br/>
 
-🌐 [Portfolio](YOUR_PORTFOLIO_URL) · 📧 [Email](mailto:YOUR_EMAIL) · 💻 [GitHub](https://github.com/binamnepal)
+<img src="https://img.shields.io/badge/Location-Kathmandu%2C%20Nepal-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Focus-Full--Stack%20Development-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Interest-AI%20%26%20Innovation-A78BFA?style=for-the-badge"/>
+
+<br/><br/>
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-6366F1?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/binamnepal">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👻 A little about me...
+## 👻 A Little About Me
 
-I'm Binam Nepal, a developer who enjoys turning ideas into practical software.
+Hey! I'm **Binam Nepal**, a developer who enjoys transforming ideas into practical software.
 
-I focus on building clean user interfaces, reliable backend systems, and applications that solve real-world problems.
+I love building applications that combine clean interfaces, reliable backend systems and intelligent features.
 
 - 🚀 Building full-stack web applications.
-- 🤖 Interested in AI integration and intelligent applications.
-- ⚙️ Enjoy working with Python and modern web technologies.
+- 🤖 Exploring Artificial Intelligence and LLM integrations.
+- ⚙️ Working with Python, Django and modern web technologies.
 - 🧠 Constantly learning, experimenting and improving.
-- 💻 I believe in building things rather than just talking about them.
+- 💡 Interested in software engineering and solving real-world problems.
+
+> "Great software starts with an idea and grows through curiosity, creativity and code."
 
 ---
 
-## 🧩 My Developer Stack
+## 🧩 Developer Identity
 
 ```javascript
 const BINAM = {
-    role: "Full-Stack Developer",
+    name: "Binam Nepal",
+    username: "binamnepal",
     location: "Kathmandu, Nepal",
+
+    role: "Full-Stack Developer",
 
     languages: [
         "Python",
@@ -72,45 +97,119 @@ const BINAM = {
         "Artificial Intelligence",
         "Web Development",
         "Software Engineering"
-    ]
+    ],
+
+    currently: "Building something awesome 🚀"
 };
 ```
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Featured Projects
+
+<div align="center">
 
 ### 🤖 LogicPixel AI Agent
 
-An AI-powered WhatsApp business assistant that handles customer enquiries, captures leads and transfers conversations to staff when needed.
+</div>
 
-`Django` `PostgreSQL` `WhatsApp Cloud API` `LLM`
+An AI-powered WhatsApp business assistant designed to automate customer interactions.
 
-[Explore Project](YOUR_LOGICPIXEL_REPOSITORY_URL)
+It answers enquiries, captures potential leads and transfers conversations to human staff when necessary.
+
+**Technologies**
+
+<img src="https://skillicons.dev/icons?i=python,django,postgres" />
+
+`WhatsApp Cloud API` `LLM` `AI Integration`
+
+<div align="center">
+
+<a href="YOUR_LOGICPIXEL_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
 
 ### 🎬 AniVexa
 
+</div>
+
 An anime streaming platform combining a modern web interface, backend services and external anime data.
 
-`Django` `React` `REST API`
+**Technologies**
 
-[Explore Project](YOUR_ANIVEXA_REPOSITORY_URL)
+<img src="https://skillicons.dev/icons?i=python,django,react" />
+
+`REST API` `React` `Django`
+
+<div align="center">
+
+<a href="YOUR_ANIVEXA_REPOSITORY_URL">
+<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
 
 ### 🌐 Personal Portfolio
 
-My personal website showcasing my projects, skills and development journey.
+</div>
 
-`HTML` `CSS` `JavaScript`
+My personal website showcasing my development journey, technical skills and projects.
 
-[Visit Portfolio](YOUR_PORTFOLIO_URL)
+**Technologies**
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+<div align="center">
+
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/Visit%20Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+</div>
 
 ---
 
 ## 🛠️ Technologies & Tools
 
+### 💻 Programming Languages
+
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,c,react,html,css,django,postgres,git,github,linux" />
+<img src="https://skillicons.dev/icons?i=python,js,c,html,css"/>
+
+</div>
+
+### ⚙️ Frameworks & Libraries
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=django,react"/>
+
+</div>
+
+### 🗄️ Databases
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres"/>
+
+</div>
+
+### 🔧 Development Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode"/>
 
 </div>
 
@@ -120,13 +219,33 @@ My personal website showcasing my projects, skills and development journey.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=binamnepal&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=binamnepal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=binamnepal&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=binamnepal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=binamnepal&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=binamnepal&theme=tokyonight&hide_border=true&background=0D1117"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=binamnepal&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=binamnepal&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -137,19 +256,29 @@ My personal website showcasing my projects, skills and development journey.
 <div align="center">
 
 <a href="https://github.com/binamnepal">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=binamnepal&label=PROFILE+VIEWS&color=8B5CF6&style=for-the-badge"/>
+
+<br/><br/>
 
 ### 💜 Dream Big. Code Bigger.
 
 *Building today what I imagined yesterday.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:8B5CF6,100:1E1B4B&height=120&section=footer"/>
 
 </div>
