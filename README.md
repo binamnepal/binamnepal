@@ -125,39 +125,11 @@ It answers enquiries, captures potential leads and transfers conversations to hu
 
 <div align="center">
 
-<a href="YOUR_LOGICPIXEL_REPOSITORY_URL">
+<a href="https://github.com/binamnepal/Logic-Pixel-V1">
 <img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
-
----
-
-<div align="center">
-
-### 🎬 AniVexa
-
-</div>
-
-An anime streaming platform combining a modern web interface, backend services and external anime data.
-
-**Technologies**
-
-<img src="https://skillicons.dev/icons?i=python,django,react" />
-
-`REST API` `React` `Django`
-
-<div align="center">
-
-<a href="YOUR_ANIVEXA_REPOSITORY_URL">
-<img src="https://img.shields.io/badge/Explore%20Project-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
 
 ### 🌐 Personal Portfolio
 
@@ -171,7 +143,7 @@ My personal website showcasing my development journey, technical skills and proj
 
 <div align="center">
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://binamnepal.com.np/">
 <img src="https://img.shields.io/badge/Visit%20Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
