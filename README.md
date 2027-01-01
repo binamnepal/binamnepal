@@ -1,45 +1,74 @@
 <div align="center">
 
-# Hi, I’m Binam Nepal 👋
+# Hi, I'm Binam Nepal 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+%26+Software+Developer;Building+intelligent+applications;Turning+ideas+into+working+software" alt="AI and software developer" />
+### Full-Stack Developer | Python Developer | AI Enthusiast
+
+Turning ideas into working software.
 
 📍 Kathmandu, Nepal
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://binamnepal.com.np)
-[![Email](https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:binamnepal@gmail.com)
+[🌐 Portfolio](YOUR_PORTFOLIO_URL) · [📧 Email](mailto:YOUR_EMAIL) · [💻 GitHub](https://github.com/binamnepal)
 
 </div>
 
-I build practical software with clean interfaces, solid backends and AI integration.
+## 👨‍💻 About Me
 
-## 🚀 Featured projects
+I'm a developer who enjoys building practical software, clean interfaces and intelligent applications.
 
-### [LogicPixel AI Agent](https://github.com/binamnepal/Logic-Pixel-V1)
-A WhatsApp business assistant that answers enquiries, captures leads and hands over to staff when needed.
+- 🔭 Currently building AI-powered applications and web platforms
+- 🌱 Exploring AI integration, backend architecture and modern web technologies
+- 💡 Interested in solving real-world problems through software
+- 🎯 Focused on clean, maintainable and scalable code
 
-`Django` `PostgreSQL` `WhatsApp Cloud API` `LLM`
+## 🚀 Featured Projects
+
+### LogicPixel AI Agent
+A WhatsApp business assistant that answers enquiries, captures leads and hands conversations over to staff when needed.
+
+**Tech:** Django · PostgreSQL · WhatsApp Cloud API · LLM
+[View Repository](LOGICPIXEL_REPO_URL)
 
 ### AniVexa
-An anime streaming platform that combines a web interface, backend services and external anime data.
+An anime streaming platform combining a modern web interface, backend services and external anime data.
 
-`Django` `React` `REST API`
+**Tech:** Django · React · REST API
+[View Repository](ANIVEXA_REPO_URL)
 
-### [Portfolio](https://binamnepal.com.np)
-My personal site, with my work and skills.
+### Personal Portfolio
+My website showcasing my projects, technical skills and development journey.
 
-`HTML` `CSS` `JavaScript`
+**Tech:** HTML · CSS · JavaScript
+[View Repository](https://github.com/binamnepal/Portfolio) · [Visit Portfolio](YOUR_PORTFOLIO_URL)
 
-## 🛠️ Tech stack
+## 🛠️ Tech Stack
+
+**Languages**
+
+<p><img src="https://skillicons.dev/icons?i=python,js,c,html,css" alt="Python, JavaScript, C, HTML, CSS" /></p>
+
+**Frameworks**
+
+<p><img src="https://skillicons.dev/icons?i=django,react" alt="Django, React" /></p>
+
+**Databases & Tools**
+
+<p><img src="https://skillicons.dev/icons?i=postgres,git,github,linux" alt="PostgreSQL, Git, GitHub, Linux" /></p>
+
+## 📊 GitHub Statistics
 
 <div align="center">
-
-![Tech stack](https://skillicons.dev/icons?i=python,js,c,react,html,css,django,postgres,git,github,linux&perline=6)
-
+<img src="https://streak-stats.demolab.com/?user=binamnepal&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
 </div>
 
----
+## 🌐 Let's Connect
+
+I'm always happy to connect with developers, collaborate on projects and explore new ideas.
 
 <div align="center">
-<sub>Learning continuously. Building deliberately.</sub>
+
+**💜 Dream Big. Code Bigger.**
+
+Thanks for visiting my profile!
+
 </div>
