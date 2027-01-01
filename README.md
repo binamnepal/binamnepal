@@ -213,29 +213,18 @@ My personal website showcasing my development journey, technical skills and proj
 
 </div>
 
----
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=binamnepal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6"/>
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=binamnepal&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=binamnepal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA"/>
+<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=binamnepal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=binamnepal&theme=tokyonight&hide_border=true&background=0D1117"/>
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=binamnepal&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=15"/>
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=binamnepal&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
