@@ -21,7 +21,7 @@
 
 <br/><br/>
 
-<a href="binamnepal.com.np">
+<a href="https://binamnepal.com.np" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="mailto:binamnepal173@gmail.com">
