@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/binam-intro.gif" alt="Binam Nepal Developer Banner"/>
+<img width="100%" src="./assets/Neon Midnight Coding Glow.gif" alt="Binam Nepal Developer Banner"/>
 
 <br/>
 
